@@ -1,1 +1,1 @@
-Welcome to the Text-Based-Adventure-Name-Pending wiki!
+Welcome to the Disaster on Dysnomia wiki!
